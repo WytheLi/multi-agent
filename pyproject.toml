@@ -1,0 +1,22 @@
+[project]
+name = "multi-agent"
+version = "1.0.0"
+description = "基于LangGraph开发的多智能体系统"
+authors = [
+    {name = "wytheli", email = "wytheli168@163.com"}
+]
+readme = "README.md"
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "langgraph (>=1.0.4,<2.0.0)",
+    "langchain-community (>=0.4.1,<0.5.0)",
+    "dashscope (>=1.25.2,<2.0.0)",
+    "langchain-mcp-adapters (>=0.1.14,<0.2.0)",
+    "langchain (>=1.1.2,<2.0.0)",
+    "faiss-cpu (>=1.13.1,<2.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
